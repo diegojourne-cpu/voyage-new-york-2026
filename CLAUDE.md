@@ -135,6 +135,7 @@ Matchs : aucun Knicks/Rangers/Devils à domicile du 28 au 31 ; Nets à l'extéri
 - 25/11 — Trajets à pied réels rue par rue sur les cartes et dans les durées (62 trajets). Dîner à Koreatown ramené à 65 min pour tenir le créneau de 20h à l'Empire State. Guide d'installation PDF (docs/, aussi dans l'appli).
 
 - 25/11 — Cartes : l'écartement des pastilles (qui les éloignait de leur vrai lieu en vue large) est remplacé par un regroupement façon Plans : au dézoom, les pastilles qui se touchent fusionnent (« 3–5 » si même jour, anneau multicolore + nombre si plusieurs jours) ; toucher = zoom ; au zoom de rue (≥ 15), côte à côte.
+- 29/11 — [guide] Demande de la famille : 9/11 Museum retiré (on garde 30 min aux bassins, en accès libre) ; un seul gratte-ciel → Empire State retiré (déjà fait), on garde le Top of the Rock au coucher du soleil le 28 ; MAD déplacé du 29 au 31 à 10h (ouverture, avant Downtown) pour ne plus l'enchaîner avec le MoMA. Le 29 finit vers 20h15. CityPASS plus rentable (Top of the Rock + AMNH ≈ 97 $ < 149 $) → billets séparés.
 
 ## 7. Rôles et file d'attente
 

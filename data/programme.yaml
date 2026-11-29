@@ -133,7 +133,7 @@ jours:
 # --------------------------------------------------------------------------
 - date: 2026-12-29
   titre: "Petits trains, Columbus Circle et MoMA"
-  theme: "Holiday Train Show dans le Bronx, MAD, MoMA, vitrines de Macy's, Empire State de nuit"
+  theme: "Holiday Train Show dans le Bronx, marché de Columbus Circle, MoMA, vitrines de Macy's, soirée Koreatown et Broadway"
   couleur: "#1f6f4a"
   depart: "08:45"
   etapes:
@@ -146,18 +146,14 @@ jours:
     - lieu: columbus_market
       titre: "Déjeuner à Columbus Circle + marché de Noël"
       trajet: { mode: metro, lignes: [B, D], de: "Bedford Park Blvd", a: "59 St–Columbus Circle", via: ["Bedford Park Blvd", "Fordham Rd (B D)", "Tremont Av (B D)", "161 St–Yankee Stadium", "145 St (B D)", "125 St (B D)", "110 St–Cathedral Pkwy (B C)", "81 St–Museum of Natural History", "72 St (B C)", "59 St–Columbus Circle"], duree: 47, detail: "12 min à pied jusqu'à la station (sortie Mosholu, Bedford Park Blvd), puis B ou D direct, ~30 min." }
-      duree: 45
-      quoi: "Déjeuner, puis le marché de Noël de Columbus Circle (vu rapidement lundi, on prend le temps)."
+      duree: 60
+      quoi: "Déjeuner, puis le marché de Noël de Columbus Circle : on prend le temps de flâner entre les stands."
       repas: "Déjeuner — Columbus Circle"
-    - lieu: mad
-      trajet: { mode: marche }
-      duree: 75
-      quoi: "Les expositions d'artisanat et de design contemporain (céramique, verre, bijoux), les ateliers d'artistes du 6e étage, puis la vue sur Columbus Circle depuis le 9e."
     - lieu: moma
-      trajet: { mode: marche, detail: "Broadway puis la 53e Rue, ~1 km." }
-      duree: 115
+      trajet: { mode: marche, detail: "Central Park South, puis la 6e Avenue et la 53e Rue, ~1,2 km." }
+      duree: 130
       quoi: "Le 5e étage (1880-1940) : La Nuit étoilée, Les Demoiselles d'Avignon, les Nymphéas, Matisse ; puis le 4e (1940-1970 : Warhol, Pollock) et le jardin de sculptures."
-      conseil: "Fermeture à 17h30 : on fait le 5e en premier."
+      conseil: "En début d'après-midi la foule du matin repart. Fermeture à 17h30 : on fait le 5e en premier."
     - lieu: macys
       trajet: { mode: metro, lignes: [F, M], de: "47-50 Sts–Rockefeller Ctr", a: "34 St–Herald Sq", via: ["47-50 Sts–Rockefeller Ctr", "42 St–Bryant Park", "34 St–Herald Sq"], duree: 18, detail: "6 min à pied jusqu'à la station (6e Av.), F ou M 2 arrêts." }
       duree: 40
@@ -166,17 +162,10 @@ jours:
     - lieu: koreatown
       titre: "Dîner à Koreatown"
       trajet: { mode: marche }
-      duree: 65
-      nuit: true
-      quoi: "Dîner dans l'ambiance électrique de la 32e Rue (barbecue coréen, ragoûts, desserts)."
-      repas: "Dîner — Koreatown (32e Rue)"
-    - lieu: empire_state
-      trajet: { mode: marche }
-      creneau: "20:00"
       duree: 75
       nuit: true
-      quoi: "La ville de nuit à 360° depuis la terrasse en plein air du 86e étage, plus l'exposition sur la construction du gratte-ciel au 2e."
-      conseil: "Réservation obligatoire avec le pass (créneau de 20h)."
+      quoi: "Dîner sans se presser dans l'ambiance électrique de la 32e Rue (barbecue coréen, ragoûts, desserts)."
+      repas: "Dîner — Koreatown (32e Rue)"
     - lieu: times_square
       titre: "Broadway de nuit → Times Square"
       trajet: { mode: marche, detail: "On remonte Broadway (Herald Sq → Times Sq)." }
@@ -250,20 +239,20 @@ jours:
 # --------------------------------------------------------------------------
 - date: 2026-12-31
   titre: "Downtown, puis le réveillon"
-  theme: "9/11 Memorial, SoHo, Little Italy, Chinatown, Seaport et l'imprimerie Bowne, Wall Street, ferry au coucher du soleil, réveillon"
+  theme: "MAD, bassins du 11-Septembre, SoHo, Little Italy, Chinatown, Seaport et l'imprimerie Bowne, Wall Street, ferry au coucher du soleil, réveillon"
   couleur: "#1d4ed8"
-  depart: "09:00"
+  depart: "09:30"
   etapes:
-    - lieu: memorial_911
-      trajet: { mode: metro, lignes: [E], de: "42 St–Port Authority", a: "World Trade Center", via: ["42 St–Port Authority", "34 St–Penn Station (8 Av)", "23 St (8 Av)", "14 St–8 Av", "W 4 St–Washington Sq", "Spring St (C E)", "Canal St (A C E)", "World Trade Center"], duree: 28, detail: "E direct jusqu'au terminus, ~15 min." }
-      creneau: "09:45"
-      duree: 105
-      quoi: "Arrivée 9h35 : 10 min autour des deux bassins du mémorial dans la lumière du matin. Puis le musée (1 h 45) : exposition historique, Foundation Hall, la « Last Column »."
-      conseil: "Créneau de 9h45 réservé avec le pass."
+    - lieu: mad
+      trajet: { mode: metro, lignes: [A, C], de: "42 St–Port Authority", a: "59 St–Columbus Circle", via: ["42 St–Port Authority", "59 St–Columbus Circle"], duree: 15, detail: "A (express) 1 arrêt, ~4 min ; sortie directe sur Columbus Circle." }
+      pas_avant: "10:00"
+      duree: 65
+      quoi: "Ouverture à 10h, musée encore calme : les expositions d'artisanat et de design contemporain (céramique, verre, bijoux), les ateliers d'artistes du 6e étage, puis la vue sur Columbus Circle depuis le 9e."
     - lieu: oculus
-      trajet: { mode: marche }
-      duree: 10
-      quoi: "La nef blanche de Calatrava. En sortant côté est : St. Paul's Chapel (1766), où priait George Washington."
+      titre: "Bassins du 11-Septembre et Oculus"
+      trajet: { mode: metro, lignes: [A], de: "59 St–Columbus Circle", a: "Chambers St (A C)", via: ["59 St–Columbus Circle", "42 St–Port Authority", "34 St–Penn Station (8 Av)", "14 St–8 Av", "W 4 St–Washington Sq", "Canal St (A C E)", "Chambers St (A C)"], duree: 25, detail: "A (express) direct, ~13 min, puis 5 min à pied par Church St." }
+      duree: 30
+      quoi: "Les deux bassins du mémorial (accès libre, sans entrer dans le musée) : les noms gravés, le « Survivor Tree ». Puis la nef blanche de Calatrava. En sortant côté est : St. Paul's Chapel (1766), où priait George Washington."
     - lieu: soho_routard
       trajet: { mode: marche, detail: "Church St puis West Broadway jusqu'à Canal St & Greene St (départ du Routard)." }
       duree: 60
@@ -271,8 +260,8 @@ jours:
     - lieu: little_italy_chinatown
       titre: "Déjeuner à Nolita / Little Italy, puis Chinatown"
       trajet: { mode: marche }
-      duree: 75
-      quoi: "Déjeuner (~45 min) sur Mulberry St ou à Nolita, puis Mott St, Pell St, la rue coudée de Doyers St et Columbus Park."
+      duree: 65
+      quoi: "Déjeuner (~40 min) sur Mulberry St ou à Nolita, puis Mott St, Pell St, la rue coudée de Doyers St et Columbus Park."
       repas: "Déjeuner — Nolita / Little Italy"
     - lieu: seaport_bowne
       trajet: { mode: marche, detail: "Par Park Row et Fulton St (~1,3 km)." }
@@ -333,7 +322,7 @@ jours:
       duree: 25
       nuit: true
       quoi: "Les illuminations « Shine Bright » et le spectacle de lumière sur le Vessel."
-      conseil: "Si Edge est la 5e attraction de votre CityPASS : 35 min au 100e étage, juste à côté."
+      conseil: "Edge (100e étage) est juste à côté, mais on a choisi un seul gratte-ciel : le Top of the Rock au coucher du soleil, le 28."
     - lieu: hudson_yards
       titre: "Dîner — Hudson Yards / Hell's Kitchen"
       trajet: { mode: marche }

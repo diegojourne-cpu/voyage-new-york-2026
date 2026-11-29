@@ -112,7 +112,7 @@ statue:
     - "09:00 Premier ferry → Liberty Island (1 h 15 sur l'île)"
     - "10:30 Ferry → Ellis Island (musée de l'Immigration, 1 h 30)"
     - "12:30 Ferry retour → Battery Park (13h)"
-    - "13:00 Déjeuner Financial District, puis 9/11 Memorial & Museum (créneau 14h, 1 h 45)"
+    - "13:00 Déjeuner Financial District, puis les bassins du 11-Septembre (accès libre, 20 min)"
     - "16:00 Wall Street, Seaport et Bowne & Co (fermeture 17h)"
     - "17:00 Coucher du soleil depuis Battery Park (le ferry de Staten Island devient inutile)"
   ce_qu_on_perd: "La balade SoHo, Little Italy et Chinatown, ainsi que le ferry de Staten Island (doublon). La balade SoHo peut remplacer Greenwich Village le 1er janvier."
@@ -148,7 +148,7 @@ autres:
   - lieu: radio_city_spectacular
     titre: "Christmas Spectacular des Rockettes"
     pourquoi: "LE spectacle de Noël new-yorkais (1 h 30, danse et parade des soldats de bois)."
-    ou_le_placer: "Mardi 29 à 19h30 à la place du dîner à Koreatown + Empire State (l'Empire State passerait au 1er janvier avant le dîner) ; ou lundi 28 à 20h00 à la place de Grand Central."
+    ou_le_placer: "Mardi 29 à 19h30, après un dîner rapide à Koreatown (la soirée est libre depuis qu'on a retiré l'Empire State) ; ou lundi 28 à 20h00 à la place de Grand Central."
     prix: "≈ 65-200 $/pers."
   - lieu: bronx_zoo_lights
     titre: "Bronx Zoo Holiday Lights"
