@@ -1,6 +1,6 @@
-# Vérification de faisabilité — générée le 25/11/2026 à 18:24
+# Vérification de faisabilité — générée le 29/11/2026 à 14:19
 
-**0 erreur(s) · 6 point(s) d'attention · 6 info(s)**
+**0 erreur(s) · 5 point(s) d'attention · 5 info(s)**
 
 ```text
 
@@ -26,14 +26,12 @@
 
 === MARDI 29 DÉCEMBRE — Petits trains, Columbus Circle et MoMA  (coucher 16:36, nuit 17:08)
   10:00–12:15  New York Botanical Garden — Holiday Train Show              ← 🚆 train S/MNR 58′ (+15′ d'attente)
-  13:10–13:55  Déjeuner à Columbus Circle + marché de Noël                 ← 🚇 metro B/D 55′
-  14:00–15:15  Museum of Arts and Design (MAD)                             ← 🚶 marche  5′
-  15:35–17:30  MoMA — Museum of Modern Art                                 ← 🚶 marche  16′
-  17:55–18:35  Macy's Herald Square : vitrines de Noël                     ← 🚇 metro F/M 21′
-  18:45–19:50  Dîner à Koreatown                                           ← 🚶 marche  10′
-  20:00–21:15  Empire State Building — observatoire du 86e (de nuit)       ← 🚶 marche  7′
-  21:40–22:00  Broadway de nuit → Times Square                             ← 🚶 marche  21′
-  22:15–22:15  Hôtel (330 W 40th St)                                       ← 🚶 marche  14′
+  13:10–14:10  Déjeuner à Columbus Circle + marché de Noël                 ← 🚇 metro B/D 55′
+  14:30–16:40  MoMA — Museum of Modern Art                                 ← 🚶 marche  17′
+  17:05–17:45  Macy's Herald Square : vitrines de Noël                     ← 🚇 metro F/M 21′
+  17:55–19:10  Dîner à Koreatown                                           ← 🚶 marche  10′
+  19:35–19:55  Broadway de nuit → Times Square                             ← 🚶 marche  21′
+  20:10–20:10  Hôtel (330 W 40th St)                                       ← 🚶 marche  14′
 
 === MERCREDI 30 DÉCEMBRE — Brooklyn, des fripes aux lumières  (coucher 16:37, nuit 17:09)
   09:55–10:45  Bushwick Collective (street art)                            ← 🚇 metro A/L 55′
@@ -48,15 +46,15 @@
   22:20–22:20  Hôtel (330 W 40th St)                                       ← 🚇 metro D 69′
 
 === JEUDI 31 DÉCEMBRE — Downtown, puis le réveillon  (coucher 16:38, nuit 17:09)
-  09:45–11:30  9/11 Memorial & Museum                                      ← 🚇 metro E 33′ (+10′ d'attente)
-  11:40–11:50  Oculus (World Trade Center Transportation Hub)              ← 🚶 marche  7′
-  12:15–13:15  Balade SoHo et Nolita (Routard p. 175)                      ← 🚶 marche  21′
-  13:30–14:45  Déjeuner à Nolita / Little Italy, puis Chinatown            ← 🚶 marche  11′
-  15:05–15:30  South Street Seaport (rues pavées) et Bowne & Co. Statione  ← 🚶 marche  19′
-  15:45–15:55  Wall Street, Federal Hall, sapin de la Bourse, Trinity Chu  ← 🚶 marche  15′
-  16:10–17:20  Staten Island Ferry (aller-retour au coucher du soleil)     ← 🚶 marche  12′
-  17:55–18:35  The Museum at FIT (expo « Doll Dressing »)                  ← 🚇 metro 1 34′
-  18:55–18:55  Pause à l'hôtel avant le réveillon                          ← 🚇 metro 1 17′
+  10:00–11:05  Museum of Arts and Design (MAD)                             ← 🚇 metro A/C 18′ (+10′ d'attente)
+  11:35–12:05  Bassins du 11-Septembre et Oculus                           ← 🚇 metro A 29′
+  12:30–13:30  Balade SoHo et Nolita (Routard p. 175)                      ← 🚶 marche  21′
+  13:45–14:50  Déjeuner à Nolita / Little Italy, puis Chinatown            ← 🚶 marche  11′
+  15:10–15:35  South Street Seaport (rues pavées) et Bowne & Co. Statione  ← 🚶 marche  19′
+  15:50–16:00  Wall Street, Federal Hall, sapin de la Bourse, Trinity Chu  ← 🚶 marche  15′
+  16:15–17:25  Staten Island Ferry (aller-retour au coucher du soleil)     ← 🚶 marche  12′
+  18:00–18:40  The Museum at FIT (expo « Doll Dressing »)                  ← 🚇 metro 1 34′
+  19:00–19:00  Pause à l'hôtel avant le réveillon                          ← 🚇 metro 1 17′
 
 === VENDREDI 1ER JANVIER — Bonne année ! Upper West Side, Village, High Line, puis JFK  (coucher 16:39, nuit 17:10)
   10:45–13:15  American Museum of Natural History                          ← 🚇 metro C 28′
@@ -71,20 +69,18 @@
 === ALERTES
 ⚠️  [2026-12-28] Patinoire Wollman (Central Park) — Horaires à confirmer : Horaires des fêtes 2026 non publiés. Horaires hebdo officiels : lun-mar 10h-14h30. L'an dernier, horaires étendus 9h-22h du 19 déc. au 1er janv. Le programme place la patinoire avant 14h30 pour être bon dans les deux cas.
 ⚠️  [2026-12-29] Macy's Herald Square : vitrines de Noël — Horaires à confirmer : Horaires du magasin pendant la semaine des fêtes non communiqués (souvent 10h-22h). Les vitrines restent visibles depuis la rue en soirée.
-⚠️  [2026-12-29] Empire State Building — observatoire du 86e (de nuit) — Horaires à confirmer : Les horaires varient selon la date (site officiel). Couramment jusqu'à minuit en période de fêtes, dernier ascenseur 23h15. À vérifier lors de la réservation.
 ⚠️  [2026-12-30] Chine à Bushwick : vintage et friperies au kilo — Horaires à confirmer : Les friperies de Brooklyn ouvrent en général entre 11h et 12h, tous les jours. À contrôler la veille (Google Maps).
 ⚠️  [2026-12-30] Déjeuner à Williamsburg + fripes et concept stores — Horaires à confirmer : Boutiques ouvertes tous les jours, généralement 11h-20h. Les marchés aux puces (Brooklyn Flea, Artists & Fleas) n'ouvrent que le week-end : aucun pendant notre séjour (lun-ven).
 ⚠️  [2026-12-31] The Museum at FIT (expo « Doll Dressing ») — Horaires à confirmer : Officiel : mer-ven 12h-20h, sam-dim 10h-17h. « Doll Dressing » jusqu'au 3 janv. 2027. Horaires du 31 déc. non publiés (fermeture anticipée possible).
 ℹ️  [2026-12-28] Patinoire Wollman (Central Park) — Réservation obligatoire, pas encore faite.
 ℹ️  [2026-12-28] Top of the Rock (Rockefeller Center) — Réservation obligatoire, pas encore faite.
 ℹ️  [2026-12-29] New York Botanical Garden — Holiday Train Show — Réservation obligatoire, pas encore faite.
-ℹ️  [2026-12-29] Empire State Building — observatoire du 86e (de nuit) — Réservation obligatoire, pas encore faite.
-ℹ️  [2026-12-31] 9/11 Memorial & Museum — Réservation obligatoire, pas encore faite.
+ℹ️  [2026-12-29] Dîner à Koreatown — Dîner à 17:55 (hors 18h-21h30) : prévoir un goûter.
 ℹ️  [2027-01-01] Départ JFK — Arrivée à JFK à 20:45, soit 3 h 14 avant le vol de 23:59.
 
 === PASS (par personne)
-  Sans pass (billets séparés)      total  314.42 €  (pour 3 :  943.26 €)
+  Sans pass (billets séparés)      total  239.07 €  (pour 3 :  717.21 €)
   New York CityPASS                total  289.29 €  (pour 3 :  867.86 €)
   New York C-All                   total  363.70 €  (pour 3 : 1091.10 €)
-  → meilleur : citypass ; métro 13 trajets → 35 $/pers.
+  → meilleur : aucun ; métro 14 trajets → 35 $/pers.
 ```

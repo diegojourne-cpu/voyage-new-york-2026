@@ -1,5 +1,5 @@
 {
- "genere_le": "25/11/2026 à 18:24",
+ "genere_le": "29/11/2026 à 14:19",
  "jours": [
   {
    "iso": "2026-12-27",
@@ -2127,7 +2127,7 @@
    "label_court": "29 décembre",
    "num": 2,
    "titre": "Petits trains, Columbus Circle et MoMA",
-   "theme": "Holiday Train Show dans le Bronx, MAD, MoMA, vitrines de Macy's, Empire State de nuit",
+   "theme": "Holiday Train Show dans le Bronx, marché de Columbus Circle, MoMA, vitrines de Macy's, soirée Koreatown et Broadway",
    "couleur": "#1f6f4a",
    "note": null,
    "soleil": {
@@ -2273,11 +2273,11 @@
      "priorite": "",
      "arrivee": "13:10",
      "debut": "13:10",
-     "fin": "13:55",
+     "fin": "14:10",
      "debut_min": 790,
-     "fin_min": 835,
+     "fin_min": 850,
      "attente": 0,
-     "duree": 45,
+     "duree": 60,
      "trajet": {
       "mode": "metro",
       "lignes": [
@@ -2345,7 +2345,7 @@
       "duree_totale": 55,
       "icone": "🚇"
      },
-     "quoi": "Déjeuner, puis le marché de Noël de Columbus Circle (vu rapidement lundi, on prend le temps).",
+     "quoi": "Déjeuner, puis le marché de Noël de Columbus Circle : on prend le temps de flâner entre les stands.",
      "conseil": "",
      "creneau": null,
      "repas": "Déjeuner — Columbus Circle",
@@ -2371,66 +2371,6 @@
     {
      "key": "2026-12-29-2",
      "n": 3,
-     "id_lieu": "mad",
-     "titre": "Museum of Arts and Design (MAD)",
-     "nom_lieu": "Museum of Arts and Design (MAD)",
-     "quartier": "Columbus Circle",
-     "adresse": "2 Columbus Circle",
-     "coord": [
-      40.7674,
-      -73.9822
-     ],
-     "coord_debut": [
-      40.7674,
-      -73.9822
-     ],
-     "origine": [
-      40.768,
-      -73.9813
-     ],
-     "waypoints": null,
-     "categorie": "musee",
-     "priorite": "absolument",
-     "arrivee": "14:00",
-     "debut": "14:00",
-     "fin": "15:15",
-     "debut_min": 840,
-     "fin_min": 915,
-     "attente": 0,
-     "duree": 75,
-     "trajet": {
-      "mode": "marche",
-      "duree_totale": 5,
-      "lignes": [],
-      "icone": "🚶",
-      "km": 0.1
-     },
-     "quoi": "Les expositions d'artisanat et de design contemporain (céramique, verre, bijoux), les ateliers d'artistes du 6e étage, puis la vue sur Columbus Circle depuis le 9e.",
-     "conseil": "",
-     "creneau": null,
-     "repas": null,
-     "prix": 20,
-     "prix_note": "adulte ≈ 20 $ (non inclus dans les pass)",
-     "pass": [],
-     "reservation": "conseillee",
-     "resa_id": "mad",
-     "heure_creuse": "Début d'après-midi en semaine : musée peu fréquenté.",
-     "astuce_photo": "Au 9e étage, grande baie sur Columbus Circle et Central Park : la photo du rond-point vu d'en haut, avec le marché de Noël.",
-     "anecdote": "Le bâtiment de 1964 (« la sucette » d'Edward Durell Stone) a été entièrement redessiné en 2008 : ses fenêtres en forme de hublots forment, vues de l'intérieur, la lettre H et la lettre I en morse… un clin d'œil à « Hi ».",
-     "noel": "",
-     "fiabilite": "probable",
-     "note_horaires": "Horaires du site officiel (madmuseum.org/visit). Un site tiers indique lundi fermé et jeudi 12h-20h : on place le MAD un mardi, ouvert dans les deux versions. 1er janvier non communiqué.",
-     "horaires_jour": "10h – 18h",
-     "lien": "https://www.madmuseum.org/visit",
-     "source": "https://www.madmuseum.org/visit",
-     "boutiques": [],
-     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=40.768,-73.9813&destination=40.7674,-73.9822&travelmode=walking",
-     "nuit": false,
-     "coucher": false
-    },
-    {
-     "key": "2026-12-29-3",
-     "n": 4,
      "id_lieu": "moma",
      "titre": "MoMA — Museum of Modern Art",
      "nom_lieu": "MoMA — Museum of Modern Art",
@@ -2445,29 +2385,29 @@
       -73.9776
      ],
      "origine": [
-      40.7674,
-      -73.9822
+      40.768,
+      -73.9813
      ],
      "waypoints": null,
      "categorie": "musee",
      "priorite": "absolument",
-     "arrivee": "15:35",
-     "debut": "15:35",
-     "fin": "17:30",
-     "debut_min": 935,
-     "fin_min": 1050,
+     "arrivee": "14:30",
+     "debut": "14:30",
+     "fin": "16:40",
+     "debut_min": 870,
+     "fin_min": 1000,
      "attente": 0,
-     "duree": 115,
+     "duree": 130,
      "trajet": {
       "mode": "marche",
-      "detail": "Broadway puis la 53e Rue, ~1 km.",
-      "duree_totale": 16,
+      "detail": "Central Park South, puis la 6e Avenue et la 53e Rue, ~1,2 km.",
+      "duree_totale": 17,
       "lignes": [],
       "icone": "🚶",
       "km": 1.0
      },
      "quoi": "Le 5e étage (1880-1940) : La Nuit étoilée, Les Demoiselles d'Avignon, les Nymphéas, Matisse ; puis le 4e (1940-1970 : Warhol, Pollock) et le jardin de sculptures.",
-     "conseil": "Fermeture à 17h30 : on fait le 5e en premier.",
+     "conseil": "En début d'après-midi la foule du matin repart. Fermeture à 17h30 : on fait le 5e en premier.",
      "creneau": null,
      "repas": null,
      "prix": 30,
@@ -2487,13 +2427,13 @@
      "lien": "https://www.moma.org/visit/",
      "source": "https://www.moma.org/visit/",
      "boutiques": [],
-     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=40.7674,-73.9822&destination=40.7614,-73.9776&travelmode=walking",
+     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=40.768,-73.9813&destination=40.7614,-73.9776&travelmode=walking",
      "nuit": false,
      "coucher": false
     },
     {
-     "key": "2026-12-29-4",
-     "n": 5,
+     "key": "2026-12-29-3",
+     "n": 4,
      "id_lieu": "macys",
      "titre": "Macy's Herald Square : vitrines de Noël",
      "nom_lieu": "Macy's Herald Square : vitrines de Noël",
@@ -2514,11 +2454,11 @@
      "waypoints": null,
      "categorie": "vitrines",
      "priorite": "",
-     "arrivee": "17:55",
-     "debut": "17:55",
-     "fin": "18:35",
-     "debut_min": 1075,
-     "fin_min": 1115,
+     "arrivee": "17:05",
+     "debut": "17:05",
+     "fin": "17:45",
+     "debut_min": 1025,
+     "fin_min": 1065,
      "attente": 0,
      "duree": 40,
      "trajet": {
@@ -2577,8 +2517,8 @@
      "coucher": false
     },
     {
-     "key": "2026-12-29-5",
-     "n": 6,
+     "key": "2026-12-29-4",
+     "n": 5,
      "id_lieu": "koreatown",
      "titre": "Dîner à Koreatown",
      "nom_lieu": "Koreatown (32e Rue)",
@@ -2599,13 +2539,13 @@
      "waypoints": null,
      "categorie": "repas",
      "priorite": "",
-     "arrivee": "18:45",
-     "debut": "18:45",
-     "fin": "19:50",
-     "debut_min": 1125,
-     "fin_min": 1190,
+     "arrivee": "17:55",
+     "debut": "17:55",
+     "fin": "19:10",
+     "debut_min": 1075,
+     "fin_min": 1150,
      "attente": 0,
-     "duree": 65,
+     "duree": 75,
      "trajet": {
       "mode": "marche",
       "duree_totale": 10,
@@ -2613,7 +2553,7 @@
       "icone": "🚶",
       "km": 0.5
      },
-     "quoi": "Dîner dans l'ambiance électrique de la 32e Rue (barbecue coréen, ragoûts, desserts).",
+     "quoi": "Dîner sans se presser dans l'ambiance électrique de la 32e Rue (barbecue coréen, ragoûts, desserts).",
      "conseil": "",
      "creneau": null,
      "repas": "Dîner — Koreatown (32e Rue)",
@@ -2637,71 +2577,8 @@
      "coucher": false
     },
     {
-     "key": "2026-12-29-6",
-     "n": 7,
-     "id_lieu": "empire_state",
-     "titre": "Empire State Building — observatoire du 86e (de nuit)",
-     "nom_lieu": "Empire State Building — observatoire du 86e (de nuit)",
-     "quartier": "Midtown South",
-     "adresse": "20 W 34th St (entrée observatoire)",
-     "coord": [
-      40.7484,
-      -73.9857
-     ],
-     "coord_debut": [
-      40.7484,
-      -73.9857
-     ],
-     "origine": [
-      40.7479,
-      -73.9867
-     ],
-     "waypoints": null,
-     "categorie": "observatoire",
-     "priorite": "",
-     "arrivee": "20:00",
-     "debut": "20:00",
-     "fin": "21:15",
-     "debut_min": 1200,
-     "fin_min": 1275,
-     "attente": 0,
-     "duree": 75,
-     "trajet": {
-      "mode": "marche",
-      "duree_totale": 7,
-      "lignes": [],
-      "icone": "🚶",
-      "km": 0.3
-     },
-     "quoi": "La ville de nuit à 360° depuis la terrasse en plein air du 86e étage, plus l'exposition sur la construction du gratte-ciel au 2e.",
-     "conseil": "Réservation obligatoire avec le pass (créneau de 20h).",
-     "creneau": "20:00",
-     "repas": null,
-     "prix": 48,
-     "prix_note": "86e étage ≈ 44-52 $ selon le créneau",
-     "pass": [
-      "citypass",
-      "call"
-     ],
-     "reservation": "obligatoire",
-     "resa_id": "empire_state",
-     "heure_creuse": "Après 20 h en semaine : moins de monde qu'au coucher du soleil, ville entièrement illuminée.",
-     "astuce_photo": "Au 86e, côté nord : le Chrysler et Midtown scintillants. Glisser l'objectif entre les barreaux du grillage pour qu'il disparaisse de la photo.",
-     "anecdote": "Construit en 410 jours (1930-31), il a été le plus haut gratte-ciel du monde pendant près de 40 ans. Sa flèche était prévue pour amarrer des dirigeables.",
-     "noel": "",
-     "fiabilite": "a_verifier",
-     "note_horaires": "Les horaires varient selon la date (site officiel). Couramment jusqu'à minuit en période de fêtes, dernier ascenseur 23h15. À vérifier lors de la réservation.",
-     "horaires_jour": "10h – 0h",
-     "lien": "https://www.esbnyc.com/buy-tickets",
-     "source": "https://www.esbnyc.com/visit/hours-of-operation",
-     "boutiques": [],
-     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=40.7479,-73.9867&destination=40.7484,-73.9857&travelmode=walking",
-     "nuit": true,
-     "coucher": false
-    },
-    {
-     "key": "2026-12-29-7",
-     "n": 8,
+     "key": "2026-12-29-5",
+     "n": 6,
      "id_lieu": "times_square",
      "titre": "Broadway de nuit → Times Square",
      "nom_lieu": "Times Square",
@@ -2716,17 +2593,17 @@
       -73.9851
      ],
      "origine": [
-      40.7484,
-      -73.9857
+      40.7479,
+      -73.9867
      ],
      "waypoints": null,
      "categorie": "quartier",
      "priorite": "",
-     "arrivee": "21:40",
-     "debut": "21:40",
-     "fin": "22:00",
-     "debut_min": 1300,
-     "fin_min": 1320,
+     "arrivee": "19:35",
+     "debut": "19:35",
+     "fin": "19:55",
+     "debut_min": 1175,
+     "fin_min": 1195,
      "attente": 0,
      "duree": 20,
      "trajet": {
@@ -2756,12 +2633,12 @@
      "lien": "",
      "source": "",
      "boutiques": [],
-     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=40.7484,-73.9857&destination=40.759,-73.9851&travelmode=walking",
+     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=40.7479,-73.9867&destination=40.759,-73.9851&travelmode=walking",
      "nuit": true,
      "coucher": false
     },
     {
-     "key": "2026-12-29-8",
+     "key": "2026-12-29-6",
      "n": 0,
      "id_lieu": "hotel",
      "titre": "Hôtel (330 W 40th St)",
@@ -2783,11 +2660,11 @@
      "waypoints": null,
      "categorie": "hotel",
      "priorite": "",
-     "arrivee": "22:15",
-     "debut": "22:15",
-     "fin": "22:15",
-     "debut_min": 1335,
-     "fin_min": 1335,
+     "arrivee": "20:10",
+     "debut": "20:10",
+     "fin": "20:10",
+     "debut_min": 1210,
+     "fin_min": 1210,
      "attente": 0,
      "duree": 0,
      "trajet": {
@@ -2835,16 +2712,10 @@
      "message": "Horaires à confirmer : Horaires du magasin pendant la semaine des fêtes non communiqués (souvent 10h-22h). Les vitrines restent visibles depuis la rue en soirée."
     },
     {
-     "niveau": "attention",
-     "jour": "2026-12-29",
-     "etape": "Empire State Building — observatoire du 86e (de nuit)",
-     "message": "Horaires à confirmer : Les horaires varient selon la date (site officiel). Couramment jusqu'à minuit en période de fêtes, dernier ascenseur 23h15. À vérifier lors de la réservation."
-    },
-    {
      "niveau": "info",
      "jour": "2026-12-29",
-     "etape": "Empire State Building — observatoire du 86e (de nuit)",
-     "message": "Réservation obligatoire, pas encore faite."
+     "etape": "Dîner à Koreatown",
+     "message": "Dîner à 17:55 (hors 18h-21h30) : prévoir un goûter."
     }
    ],
    "features": [
@@ -3257,53 +3128,24 @@
         40.76784
        ],
        [
-        -73.98139,
-        40.76765
+        -73.98131,
+        40.76771
        ],
        [
-        -73.98182,
-        40.76749
+        -73.98149,
+        40.76761
        ],
        [
-        -73.98211,
-        40.76754
-       ],
-       [
-        -73.9822,
-        40.7674
-       ]
-      ]
-     }
-    },
-    {
-     "type": "Feature",
-     "properties": {
-      "jour": "2026-12-29",
-      "mode": "marche",
-      "couleur": "#1f6f4a"
-     },
-     "geometry": {
-      "type": "LineString",
-      "coordinates": [
-       [
-        -73.9822,
-        40.7674
+        -73.98186,
+        40.76551
        ],
        [
         -73.98184,
-        40.76723
+        40.76548
        ],
        [
-        -73.98184,
-        40.76718
-       ],
-       [
-        -73.98211,
-        40.76558
-       ],
-       [
-        -73.98237,
-        40.76472
+        -73.98208,
+        40.76478
        ],
        [
         -73.98216,
@@ -3479,41 +3321,12 @@
         40.74778
        ],
        [
-        -73.98559,
-        40.74727
+        -73.98807,
+        40.74832
        ],
        [
-        -73.98513,
-        40.74789
-       ],
-       [
-        -73.98585,
-        40.74819
-       ]
-      ]
-     }
-    },
-    {
-     "type": "Feature",
-     "properties": {
-      "jour": "2026-12-29",
-      "mode": "marche",
-      "couleur": "#1f6f4a"
-     },
-     "geometry": {
-      "type": "LineString",
-      "coordinates": [
-       [
-        -73.98585,
-        40.74819
-       ],
-       [
-        -73.98793,
-        40.74907
-       ],
-       [
-        -73.98784,
-        40.74949
+        -73.98787,
+        40.74941
        ],
        [
         -73.98761,
@@ -5435,7 +5248,7 @@
    "label_court": "31 décembre",
    "num": 4,
    "titre": "Downtown, puis le réveillon",
-   "theme": "9/11 Memorial, SoHo, Little Italy, Chinatown, Seaport et l'imprimerie Bowne, Wall Street, ferry au coucher du soleil, réveillon",
+   "theme": "MAD, bassins du 11-Septembre, SoHo, Little Italy, Chinatown, Seaport et l'imprimerie Bowne, Wall Street, ferry au coucher du soleil, réveillon",
    "couleur": "#1d4ed8",
    "note": null,
    "soleil": {
@@ -5443,23 +5256,23 @@
     "coucher": "16:38",
     "nuit": "17:09"
    },
-   "depart": "09:00",
+   "depart": "09:30",
    "etapes": [
     {
      "key": "2026-12-31-0",
      "n": 1,
-     "id_lieu": "memorial_911",
-     "titre": "9/11 Memorial & Museum",
-     "nom_lieu": "9/11 Memorial & Museum",
-     "quartier": "Financial District / World Trade Center",
-     "adresse": "180 Greenwich St (musée) — bassins du mémorial en accès libre",
+     "id_lieu": "mad",
+     "titre": "Museum of Arts and Design (MAD)",
+     "nom_lieu": "Museum of Arts and Design (MAD)",
+     "quartier": "Columbus Circle",
+     "adresse": "2 Columbus Circle",
      "coord": [
-      40.7114,
-      -74.0134
+      40.7674,
+      -73.9822
      ],
      "coord_debut": [
-      40.7114,
-      -74.0134
+      40.7674,
+      -73.9822
      ],
      "origine": [
       40.7564,
@@ -5467,93 +5280,61 @@
      ],
      "waypoints": null,
      "categorie": "musee",
-     "priorite": "plus",
-     "arrivee": "09:35",
-     "debut": "09:45",
-     "fin": "11:30",
-     "debut_min": 585,
-     "fin_min": 690,
+     "priorite": "absolument",
+     "arrivee": "09:50",
+     "debut": "10:00",
+     "fin": "11:05",
+     "debut_min": 600,
+     "fin_min": 665,
      "attente": 10,
-     "duree": 105,
+     "duree": 65,
      "trajet": {
       "mode": "metro",
       "lignes": [
-       "E"
+       "A",
+       "C"
       ],
       "de": "42 St–Port Authority",
-      "a": "World Trade Center",
+      "a": "59 St–Columbus Circle",
       "via": [
        "42 St–Port Authority",
-       "34 St–Penn Station (8 Av)",
-       "23 St (8 Av)",
-       "14 St–8 Av",
-       "W 4 St–Washington Sq",
-       "Spring St (C E)",
-       "Canal St (A C E)",
-       "World Trade Center"
+       "59 St–Columbus Circle"
       ],
-      "duree": 28,
-      "detail": "E direct jusqu'au terminus, ~15 min.",
+      "duree": 15,
+      "detail": "A (express) 1 arrêt, ~4 min ; sortie directe sur Columbus Circle.",
       "via_coords": [
        [
         40.7572,
         -73.9898
        ],
        [
-        40.7523,
-        -73.9932
-       ],
-       [
-        40.7457,
-        -73.998
-       ],
-       [
-        40.7398,
-        -74.0021
-       ],
-       [
-        40.7322,
-        -74.0005
-       ],
-       [
-        40.7262,
-        -74.0038
-       ],
-       [
-        40.7209,
-        -74.0052
-       ],
-       [
-        40.7126,
-        -74.0099
+        40.7682,
+        -73.9819
        ]
       ],
-      "duree_totale": 33,
+      "duree_totale": 18,
       "icone": "🚇"
      },
-     "quoi": "Arrivée 9h35 : 10 min autour des deux bassins du mémorial dans la lumière du matin. Puis le musée (1 h 45) : exposition historique, Foundation Hall, la « Last Column ».",
-     "conseil": "Créneau de 9h45 réservé avec le pass.",
-     "creneau": "09:45",
+     "quoi": "Ouverture à 10h, musée encore calme : les expositions d'artisanat et de design contemporain (céramique, verre, bijoux), les ateliers d'artistes du 6e étage, puis la vue sur Columbus Circle depuis le 9e.",
+     "conseil": "",
+     "creneau": null,
      "repas": null,
-     "prix": 33,
-     "prix_note": "adulte ≈ 29-33 $",
-     "pass": [
-      "citypass",
-      "call"
-     ],
-     "reservation": "obligatoire",
-     "resa_id": "memorial_911",
-     "heure_creuse": "Premier créneau (9 h) : on traverse l'exposition historique avant les groupes scolaires et les cars.",
-     "astuce_photo": "Au mémorial (dehors) : le reflet du One WTC dans l'eau qui tombe, depuis l'angle sud-ouest du bassin nord. Dans le musée, le « Survivor Tree » est visible par les baies vitrées.",
-     "anecdote": "Chaque jour, le personnel glisse une rose blanche dans le nom gravé des victimes dont c'est l'anniversaire. Le poirier « Survivor Tree », retrouvé calciné sous les décombres, refleurit chaque printemps.",
+     "prix": 20,
+     "prix_note": "adulte ≈ 20 $ (non inclus dans les pass)",
+     "pass": [],
+     "reservation": "conseillee",
+     "resa_id": "mad",
+     "heure_creuse": "Début d'après-midi en semaine : musée peu fréquenté.",
+     "astuce_photo": "Au 9e étage, grande baie sur Columbus Circle et Central Park : la photo du rond-point vu d'en haut, avec le marché de Noël.",
+     "anecdote": "Le bâtiment de 1964 (« la sucette » d'Edward Durell Stone) a été entièrement redessiné en 2008 : ses fenêtres en forme de hublots forment, vues de l'intérieur, la lettre H et la lettre I en morse… un clin d'œil à « Hi ».",
      "noel": "",
      "fiabilite": "probable",
-     "note_horaires": "Musée ouvert du mercredi au lundi 9h-19h (dernière entrée 17h30) et certains mardis. Horaires du 31 déc. / 1er janv. à vérifier. Bassins du mémorial : accès libre en journée.",
-     "horaires_jour": "9h – 19h",
-     "lien": "https://www.911memorial.org/visit",
-     "source": "https://911memorial.org/special-hours",
+     "note_horaires": "Horaires du site officiel (madmuseum.org/visit). Un site tiers indique lundi fermé et jeudi 12h-20h : on place le MAD un mardi, ouvert dans les deux versions. 1er janvier non communiqué.",
+     "horaires_jour": "10h – 18h",
+     "lien": "https://www.madmuseum.org/visit",
+     "source": "https://www.madmuseum.org/visit",
      "boutiques": [],
-     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=40.7564,-73.9915&destination=40.7114,-74.0134&travelmode=transit",
+     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=40.7564,-73.9915&destination=40.7674,-73.9822&travelmode=transit",
      "nuit": false,
      "coucher": false
     },
@@ -5561,7 +5342,7 @@
      "key": "2026-12-31-1",
      "n": 2,
      "id_lieu": "oculus",
-     "titre": "Oculus (World Trade Center Transportation Hub)",
+     "titre": "Bassins du 11-Septembre et Oculus",
      "nom_lieu": "Oculus (World Trade Center Transportation Hub)",
      "quartier": "World Trade Center",
      "adresse": "Church St & Fulton St",
@@ -5574,27 +5355,71 @@
       -74.011
      ],
      "origine": [
-      40.7114,
-      -74.0134
+      40.7674,
+      -73.9822
      ],
      "waypoints": null,
      "categorie": "monument",
      "priorite": "",
-     "arrivee": "11:40",
-     "debut": "11:40",
-     "fin": "11:50",
-     "debut_min": 700,
-     "fin_min": 710,
+     "arrivee": "11:35",
+     "debut": "11:35",
+     "fin": "12:05",
+     "debut_min": 695,
+     "fin_min": 725,
      "attente": 0,
-     "duree": 10,
+     "duree": 30,
      "trajet": {
-      "mode": "marche",
-      "duree_totale": 7,
-      "lignes": [],
-      "icone": "🚶",
-      "km": 0.3
+      "mode": "metro",
+      "lignes": [
+       "A"
+      ],
+      "de": "59 St–Columbus Circle",
+      "a": "Chambers St (A C)",
+      "via": [
+       "59 St–Columbus Circle",
+       "42 St–Port Authority",
+       "34 St–Penn Station (8 Av)",
+       "14 St–8 Av",
+       "W 4 St–Washington Sq",
+       "Canal St (A C E)",
+       "Chambers St (A C)"
+      ],
+      "duree": 25,
+      "detail": "A (express) direct, ~13 min, puis 5 min à pied par Church St.",
+      "via_coords": [
+       [
+        40.7682,
+        -73.9819
+       ],
+       [
+        40.7572,
+        -73.9898
+       ],
+       [
+        40.7523,
+        -73.9932
+       ],
+       [
+        40.7398,
+        -74.0021
+       ],
+       [
+        40.7322,
+        -74.0005
+       ],
+       [
+        40.7209,
+        -74.0052
+       ],
+       [
+        40.7143,
+        -74.0087
+       ]
+      ],
+      "duree_totale": 29,
+      "icone": "🚇"
      },
-     "quoi": "La nef blanche de Calatrava. En sortant côté est : St. Paul's Chapel (1766), où priait George Washington.",
+     "quoi": "Les deux bassins du mémorial (accès libre, sans entrer dans le musée) : les noms gravés, le « Survivor Tree ». Puis la nef blanche de Calatrava. En sortant côté est : St. Paul's Chapel (1766), où priait George Washington.",
      "conseil": "",
      "creneau": null,
      "repas": null,
@@ -5613,7 +5438,7 @@
      "lien": "",
      "source": "",
      "boutiques": [],
-     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=40.7114,-74.0134&destination=40.7116,-74.011&travelmode=walking",
+     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=40.7674,-73.9822&destination=40.7116,-74.011&travelmode=transit",
      "nuit": false,
      "coucher": false
     },
@@ -5685,11 +5510,11 @@
      ],
      "categorie": "balade",
      "priorite": "",
-     "arrivee": "12:15",
-     "debut": "12:15",
-     "fin": "13:15",
-     "debut_min": 735,
-     "fin_min": 795,
+     "arrivee": "12:30",
+     "debut": "12:30",
+     "fin": "13:30",
+     "debut_min": 750,
+     "fin_min": 810,
      "attente": 0,
      "duree": 60,
      "trajet": {
@@ -5767,13 +5592,13 @@
      ],
      "categorie": "balade",
      "priorite": "",
-     "arrivee": "13:30",
-     "debut": "13:30",
-     "fin": "14:45",
-     "debut_min": 810,
-     "fin_min": 885,
+     "arrivee": "13:45",
+     "debut": "13:45",
+     "fin": "14:50",
+     "debut_min": 825,
+     "fin_min": 890,
      "attente": 0,
-     "duree": 75,
+     "duree": 65,
      "trajet": {
       "mode": "marche",
       "duree_totale": 11,
@@ -5781,7 +5606,7 @@
       "icone": "🚶",
       "km": 0.6
      },
-     "quoi": "Déjeuner (~45 min) sur Mulberry St ou à Nolita, puis Mott St, Pell St, la rue coudée de Doyers St et Columbus Park.",
+     "quoi": "Déjeuner (~40 min) sur Mulberry St ou à Nolita, puis Mott St, Pell St, la rue coudée de Doyers St et Columbus Park.",
      "conseil": "",
      "creneau": null,
      "repas": "Déjeuner — Nolita / Little Italy",
@@ -5827,11 +5652,11 @@
      "waypoints": null,
      "categorie": "boutique_musee",
      "priorite": "plus",
-     "arrivee": "15:05",
-     "debut": "15:05",
-     "fin": "15:30",
-     "debut_min": 905,
-     "fin_min": 930,
+     "arrivee": "15:10",
+     "debut": "15:10",
+     "fin": "15:35",
+     "debut_min": 910,
+     "fin_min": 935,
      "attente": 0,
      "duree": 25,
      "trajet": {
@@ -5888,11 +5713,11 @@
      "waypoints": null,
      "categorie": "balade",
      "priorite": "",
-     "arrivee": "15:45",
-     "debut": "15:45",
-     "fin": "15:55",
-     "debut_min": 945,
-     "fin_min": 955,
+     "arrivee": "15:50",
+     "debut": "15:50",
+     "fin": "16:00",
+     "debut_min": 950,
+     "fin_min": 960,
      "attente": 0,
      "duree": 10,
      "trajet": {
@@ -5948,11 +5773,11 @@
      "waypoints": null,
      "categorie": "panorama",
      "priorite": "",
-     "arrivee": "16:10",
-     "debut": "16:10",
-     "fin": "17:20",
-     "debut_min": 970,
-     "fin_min": 1040,
+     "arrivee": "16:15",
+     "debut": "16:15",
+     "fin": "17:25",
+     "debut_min": 975,
+     "fin_min": 1045,
      "attente": 0,
      "duree": 70,
      "trajet": {
@@ -6009,11 +5834,11 @@
      "waypoints": null,
      "categorie": "musee",
      "priorite": "plus",
-     "arrivee": "17:55",
-     "debut": "17:55",
-     "fin": "18:35",
-     "debut_min": 1075,
-     "fin_min": 1115,
+     "arrivee": "18:00",
+     "debut": "18:00",
+     "fin": "18:40",
+     "debut_min": 1080,
+     "fin_min": 1120,
      "attente": 0,
      "duree": 40,
      "trajet": {
@@ -6123,11 +5948,11 @@
      "waypoints": null,
      "categorie": "hotel",
      "priorite": "",
-     "arrivee": "18:55",
-     "debut": "18:55",
-     "fin": "18:55",
-     "debut_min": 1135,
-     "fin_min": 1135,
+     "arrivee": "19:00",
+     "debut": "19:00",
+     "fin": "19:00",
+     "debut_min": 1140,
+     "fin_min": 1140,
      "attente": 0,
      "duree": 0,
      "trajet": {
@@ -6186,12 +6011,6 @@
     }
    ],
    "alertes": [
-    {
-     "niveau": "info",
-     "jour": "2026-12-31",
-     "etape": "9/11 Memorial & Museum",
-     "message": "Réservation obligatoire, pas encore faite."
-    },
     {
      "niveau": "attention",
      "jour": "2026-12-31",
@@ -6252,32 +6071,8 @@
         40.7572
        ],
        [
-        -73.9932,
-        40.7523
-       ],
-       [
-        -73.998,
-        40.7457
-       ],
-       [
-        -74.0021,
-        40.7398
-       ],
-       [
-        -74.0005,
-        40.7322
-       ],
-       [
-        -74.0038,
-        40.7262
-       ],
-       [
-        -74.0052,
-        40.7209
-       ],
-       [
-        -74.0099,
-        40.7126
+        -73.9819,
+        40.7682
        ]
       ]
      }
@@ -6293,8 +6088,135 @@
       "type": "LineString",
       "coordinates": [
        [
-        -74.00992,
-        40.71261
+        -73.98193,
+        40.76819
+       ],
+       [
+        -73.98192,
+        40.76816
+       ],
+       [
+        -73.982,
+        40.76811
+       ],
+       [
+        -73.98198,
+        40.76802
+       ],
+       [
+        -73.98227,
+        40.76781
+       ],
+       [
+        -73.98245,
+        40.76757
+       ],
+       [
+        -73.9822,
+        40.7674
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "jour": "2026-12-31",
+      "mode": "marche",
+      "couleur": "#1d4ed8"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.9822,
+        40.7674
+       ],
+       [
+        -73.98245,
+        40.76757
+       ],
+       [
+        -73.98227,
+        40.76781
+       ],
+       [
+        -73.98198,
+        40.76802
+       ],
+       [
+        -73.982,
+        40.76811
+       ],
+       [
+        -73.98192,
+        40.76816
+       ],
+       [
+        -73.98193,
+        40.76819
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "jour": "2026-12-31",
+      "mode": "metro",
+      "couleur": "#0039A6"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -73.9819,
+        40.7682
+       ],
+       [
+        -73.9898,
+        40.7572
+       ],
+       [
+        -73.9932,
+        40.7523
+       ],
+       [
+        -74.0021,
+        40.7398
+       ],
+       [
+        -74.0005,
+        40.7322
+       ],
+       [
+        -74.0052,
+        40.7209
+       ],
+       [
+        -74.0087,
+        40.7143
+       ]
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "jour": "2026-12-31",
+      "mode": "marche",
+      "couleur": "#1d4ed8"
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -74.00862,
+        40.71429
+       ],
+       [
+        -74.00999,
+        40.71253
        ],
        [
         -74.01024,
@@ -6313,93 +6235,8 @@
         40.71161
        ],
        [
-        -74.01061,
-        40.71153
-       ],
-       [
-        -74.01194,
-        40.71196
-       ],
-       [
-        -74.01207,
-        40.71204
-       ],
-       [
-        -74.01214,
-        40.71186
-       ],
-       [
-        -74.01218,
-        40.71185
-       ],
-       [
-        -74.01223,
-        40.71169
-       ],
-       [
-        -74.01282,
-        40.71167
-       ],
-       [
-        -74.01303,
-        40.71172
-       ],
-       [
-        -74.0133,
-        40.71136
-       ],
-       [
-        -74.0134,
-        40.7114
-       ]
-      ]
-     }
-    },
-    {
-     "type": "Feature",
-     "properties": {
-      "jour": "2026-12-31",
-      "mode": "marche",
-      "couleur": "#1d4ed8"
-     },
-     "geometry": {
-      "type": "LineString",
-      "coordinates": [
-       [
-        -74.0134,
-        40.7114
-       ],
-       [
-        -74.0133,
-        40.71136
-       ],
-       [
-        -74.01303,
-        40.71172
-       ],
-       [
-        -74.01282,
-        40.71167
-       ],
-       [
-        -74.01223,
-        40.71169
-       ],
-       [
-        -74.01218,
-        40.71185
-       ],
-       [
-        -74.01214,
-        40.71186
-       ],
-       [
-        -74.01207,
-        40.71204
-       ],
-       [
-        -74.01194,
-        40.71196
+        -74.01062,
+        40.71151
        ],
        [
         -74.01098,
@@ -7288,8 +7125,8 @@
      40.7013
     ],
     [
-     -73.9869,
-     40.7572
+     -73.9819,
+     40.7682
     ]
    ]
   },
@@ -7762,7 +7599,7 @@
       "km": 0.0
      },
      "quoi": "Les illuminations « Shine Bright » et le spectacle de lumière sur le Vessel.",
-     "conseil": "Si Edge est la 5e attraction de votre CityPASS : 35 min au 100e étage, juste à côté.",
+     "conseil": "Edge (100e étage) est juste à côté, mais on a choisi un seul gratte-ciel : le Top of the Rock au coucher du soleil, le 28.",
      "creneau": null,
      "repas": null,
      "prix": 0,
@@ -9040,16 +8877,10 @@
    "message": "Horaires à confirmer : Horaires du magasin pendant la semaine des fêtes non communiqués (souvent 10h-22h). Les vitrines restent visibles depuis la rue en soirée."
   },
   {
-   "niveau": "attention",
-   "jour": "2026-12-29",
-   "etape": "Empire State Building — observatoire du 86e (de nuit)",
-   "message": "Horaires à confirmer : Les horaires varient selon la date (site officiel). Couramment jusqu'à minuit en période de fêtes, dernier ascenseur 23h15. À vérifier lors de la réservation."
-  },
-  {
    "niveau": "info",
    "jour": "2026-12-29",
-   "etape": "Empire State Building — observatoire du 86e (de nuit)",
-   "message": "Réservation obligatoire, pas encore faite."
+   "etape": "Dîner à Koreatown",
+   "message": "Dîner à 17:55 (hors 18h-21h30) : prévoir un goûter."
   },
   {
    "niveau": "attention",
@@ -9062,12 +8893,6 @@
    "jour": "2026-12-30",
    "etape": "Déjeuner à Williamsburg + fripes et concept stores",
    "message": "Horaires à confirmer : Boutiques ouvertes tous les jours, généralement 11h-20h. Les marchés aux puces (Brooklyn Flea, Artists & Fleas) n'ouvrent que le week-end : aucun pendant notre séjour (lun-ven)."
-  },
-  {
-   "niveau": "info",
-   "jour": "2026-12-31",
-   "etape": "9/11 Memorial & Museum",
-   "message": "Réservation obligatoire, pas encore faite."
   },
   {
    "niveau": "attention",
@@ -9084,20 +8909,20 @@
  ],
  "nb": {
   "erreur": 0,
-  "attention": 6,
-  "info": 6
+  "attention": 5,
+  "info": 5
  },
  "reservations": [
   {
    "id": "pass",
-   "titre": "CityPASS New York (5 attractions) × 3",
+   "titre": "CityPASS New York (5 attractions) × 3 — n'est plus rentable",
    "urgence": 1,
    "quand": "Maintenant (il faut le pass pour réserver le Top of the Rock et l'Empire State)",
    "creneau": "Activation automatique à la première attraction (valable 9 jours)",
    "prix": "138,59 € + 1,86 € de frais par adulte ≈ 421 € pour 3",
    "lien": "https://www.citypass.com/new-york",
-   "detail": "Choisir dans l'appli : Top of the Rock, Empire State, AMNH, 9/11 Memorial & Museum + une 5e (Statue de la Liberté si l'option est retenue, sinon Edge).",
-   "statut": "a_faire"
+   "detail": "Plus rentable depuis le 29/11 (Empire State et 9/11 Museum retirés) : il ne reste que le Top of the Rock et l'AMNH, ≈ 97 $ en billets séparés contre 149 $ le pass. On achète les billets directement.",
+   "statut": "inutile"
   },
   {
    "id": "nybg",
@@ -9113,9 +8938,9 @@
    "id": "top_of_the_rock",
    "titre": "Top of the Rock — créneau coucher du soleil",
    "urgence": 1,
-   "quand": "Juste après l'achat du CityPASS",
+   "quand": "Maintenant : c'est le créneau le plus demandé de l'année",
    "creneau": "Lundi 28 décembre — 16h15 (coucher du soleil à 16h35)",
-   "prix": "Inclus dans le CityPASS (un supplément « sunset » peut être demandé)",
+   "prix": "≈ 55-65 $ par personne (tarif dynamique), sur le site officiel",
    "lien": "https://www.rockefellercenter.com/attractions/top-of-the-rock-observation-deck/",
    "statut": "a_faire"
   },
@@ -9151,23 +8976,23 @@
   },
   {
    "id": "empire_state",
-   "titre": "Empire State Building — créneau de nuit",
+   "titre": "(Retiré du programme) Empire State Building — créneau de nuit",
    "urgence": 2,
    "quand": "Après l'achat du pass, avant mi-décembre",
    "creneau": "Mardi 29 décembre — 20h00",
    "prix": "Inclus dans le CityPASS",
    "lien": "https://www.esbnyc.com/buy-tickets",
-   "statut": "a_faire"
+   "statut": "inutile"
   },
   {
    "id": "memorial_911",
-   "titre": "9/11 Memorial & Museum",
+   "titre": "(Retiré du programme) 9/11 Memorial & Museum",
    "urgence": 2,
    "quand": "Après l'achat du pass",
    "creneau": "Jeudi 31 décembre — 9h45",
    "prix": "Inclus dans le CityPASS",
    "lien": "https://www.911memorial.org/visit",
-   "statut": "a_faire"
+   "statut": "inutile"
   },
   {
    "id": "wollman",
@@ -9194,7 +9019,7 @@
    "titre": "MoMA — billets",
    "urgence": 3,
    "quand": "La semaine précédente",
-   "creneau": "Mardi 29 décembre — 15h30",
+   "creneau": "Mardi 29 décembre — 14h30",
    "prix": "30 $ par personne",
    "lien": "https://www.moma.org/visit/",
    "statut": "a_faire"
@@ -9204,18 +9029,18 @@
    "titre": "Museum of Arts and Design",
    "urgence": 3,
    "quand": "La veille (ou sur place)",
-   "creneau": "Mardi 29 décembre — 14h00",
+   "creneau": "Jeudi 31 décembre — 10h00 (ouverture)",
    "prix": "≈ 20 $ par personne",
    "lien": "https://www.madmuseum.org/visit",
    "statut": "a_faire"
   },
   {
    "id": "amnh",
-   "titre": "AMNH — réservation du créneau avec le pass",
+   "titre": "AMNH — billets datés",
    "urgence": 3,
    "quand": "La semaine précédente",
    "creneau": "Vendredi 1er janvier — 10h45",
-   "prix": "Inclus dans le CityPASS (suppléments : planétarium, papillons)",
+   "prix": "37 $ par personne (suppléments : planétarium, papillons)",
    "lien": "https://www.amnh.org/plan-your-visit",
    "statut": "a_faire"
   },
@@ -9227,7 +9052,7 @@
    "creneau": "—",
    "prix": "Gratuit",
    "lien": "https://omny.info",
-   "detail": "Citymapper (trajets), TrainTime (Metro-North), NYC Ferry, CityPASS. Activer le sans-contact (Apple Pay / Google Pay) sur chaque téléphone ou carte.",
+   "detail": "Citymapper (trajets), TrainTime (Metro-North), NYC Ferry. Activer le sans-contact (Apple Pay / Google Pay) sur chaque téléphone ou carte.",
    "statut": "a_faire"
   },
   {
@@ -9238,7 +9063,7 @@
    "creneau": "—",
    "prix": "—",
    "lien": "https://wollmanrinknyc.com/plan/",
-   "detail": "Demander à Claude : « vérifie les points ⚠️ » (patinoire Wollman, Museum at FIT le 31, Bowne & Co le 31, MAD, ferry d'hiver, Empire State) puis régénérer.",
+   "detail": "Demander à Claude : « vérifie les points ⚠️ » (patinoire Wollman, Museum at FIT le 31, Bowne & Co le 31, MAD le 31, ferry d'hiver) puis régénérer.",
    "statut": "a_faire"
   },
   {
@@ -9440,7 +9265,7 @@
    "09:00 Premier ferry → Liberty Island (1 h 15 sur l'île)",
    "10:30 Ferry → Ellis Island (musée de l'Immigration, 1 h 30)",
    "12:30 Ferry retour → Battery Park (13h)",
-   "13:00 Déjeuner Financial District, puis 9/11 Memorial & Museum (créneau 14h, 1 h 45)",
+   "13:00 Déjeuner Financial District, puis les bassins du 11-Septembre (accès libre, 20 min)",
    "16:00 Wall Street, Seaport et Bowne & Co (fermeture 17h)",
    "17:00 Coucher du soleil depuis Battery Park (le ferry de Staten Island devient inutile)"
   ],
@@ -9478,7 +9303,7 @@
    "lieu": "radio_city_spectacular",
    "titre": "Christmas Spectacular des Rockettes",
    "pourquoi": "LE spectacle de Noël new-yorkais (1 h 30, danse et parade des soldats de bois).",
-   "ou_le_placer": "Mardi 29 à 19h30 à la place du dîner à Koreatown + Empire State (l'Empire State passerait au 1er janvier avant le dîner) ; ou lundi 28 à 20h00 à la place de Grand Central.",
+   "ou_le_placer": "Mardi 29 à 19h30, après un dîner rapide à Koreatown (la soirée est libre depuis qu'on a retiré l'Empire State) ; ou lundi 28 à 20h00 à la place de Grand Central.",
    "prix": "≈ 65-200 $/pers."
   },
   {
@@ -9608,13 +9433,6 @@
       "note": "All-Garden Pass week-end/fêtes ≈ 35-45 $ (tarif variable selon la date, à vérifier au moment de l'achat)"
      },
      {
-      "id": "mad",
-      "nom": "Museum of Arts and Design (MAD)",
-      "prix": 20,
-      "pass": [],
-      "note": "adulte ≈ 20 $ (non inclus dans les pass)"
-     },
-     {
       "id": "moma",
       "nom": "MoMA — Museum of Modern Art",
       "prix": 30,
@@ -9624,24 +9442,11 @@
       "note": "adulte 30 $ (28 $ en ligne selon un guide)"
      },
      {
-      "id": "empire_state",
-      "nom": "Empire State Building — observatoire du 86e (de nuit)",
-      "prix": 48,
-      "pass": [
-       "citypass",
-       "call"
-      ],
-      "note": "86e étage ≈ 44-52 $ selon le créneau"
-     },
-     {
-      "id": "memorial_911",
-      "nom": "9/11 Memorial & Museum",
-      "prix": 33,
-      "pass": [
-       "citypass",
-       "call"
-      ],
-      "note": "adulte ≈ 29-33 $"
+      "id": "mad",
+      "nom": "Museum of Arts and Design (MAD)",
+      "prix": 20,
+      "pass": [],
+      "note": "adulte ≈ 20 $ (non inclus dans les pass)"
      },
      {
       "id": "amnh",
@@ -9658,8 +9463,8 @@
     "bonus": [],
     "valeur_bonus_usd": 0,
     "economie_eur_pp": 0,
-    "total_eur_pp": 314.4186046511628,
-    "total_eur_3": 943.2558139534884
+    "total_eur_pp": 239.06976744186048,
+    "total_eur_3": 717.2093023255815
    },
    {
     "code": "citypass",
@@ -9677,16 +9482,6 @@
       "note": "créneau coucher de soleil ≈ 55-65 $ (tarif dynamique ; 45-47 $ hors pointe)"
      },
      {
-      "id": "empire_state",
-      "nom": "Empire State Building — observatoire du 86e (de nuit)",
-      "prix": 48,
-      "pass": [
-       "citypass",
-       "call"
-      ],
-      "note": "86e étage ≈ 44-52 $ selon le créneau"
-     },
-     {
       "id": "amnh",
       "nom": "American Museum of Natural History",
       "prix": 37,
@@ -9695,16 +9490,6 @@
        "call"
       ],
       "note": "entrée générale adulte 37 $ (planétarium et expos spéciales en supplément)"
-     },
-     {
-      "id": "memorial_911",
-      "nom": "9/11 Memorial & Museum",
-      "prix": 33,
-      "pass": [
-       "citypass",
-       "call"
-      ],
-      "note": "adulte ≈ 29-33 $"
      }
     ],
     "hors": [
@@ -9730,13 +9515,6 @@
       "note": "All-Garden Pass week-end/fêtes ≈ 35-45 $ (tarif variable selon la date, à vérifier au moment de l'achat)"
      },
      {
-      "id": "mad",
-      "nom": "Museum of Arts and Design (MAD)",
-      "prix": 20,
-      "pass": [],
-      "note": "adulte ≈ 20 $ (non inclus dans les pass)"
-     },
-     {
       "id": "moma",
       "nom": "MoMA — Museum of Modern Art",
       "prix": 30,
@@ -9744,9 +9522,16 @@
        "call"
       ],
       "note": "adulte 30 $ (28 $ en ligne selon un guide)"
+     },
+     {
+      "id": "mad",
+      "nom": "Museum of Arts and Design (MAD)",
+      "prix": 20,
+      "pass": [],
+      "note": "adulte ≈ 20 $ (non inclus dans les pass)"
      }
     ],
-    "valeur_couverte_usd": 178,
+    "valeur_couverte_usd": 97,
     "bonus": [
      {
       "id": "edge",
@@ -9755,7 +9540,7 @@
      }
     ],
     "valeur_bonus_usd": 45,
-    "economie_eur_pp": 25.131395348837202,
+    "economie_eur_pp": -50.21744186046513,
     "total_eur_pp": 289.2872093023256,
     "total_eur_3": 867.8616279069768
    },
@@ -9784,26 +9569,6 @@
       "note": "adulte 30 $ (28 $ en ligne selon un guide)"
      },
      {
-      "id": "empire_state",
-      "nom": "Empire State Building — observatoire du 86e (de nuit)",
-      "prix": 48,
-      "pass": [
-       "citypass",
-       "call"
-      ],
-      "note": "86e étage ≈ 44-52 $ selon le créneau"
-     },
-     {
-      "id": "memorial_911",
-      "nom": "9/11 Memorial & Museum",
-      "prix": 33,
-      "pass": [
-       "citypass",
-       "call"
-      ],
-      "note": "adulte ≈ 29-33 $"
-     },
-     {
       "id": "amnh",
       "nom": "American Museum of Natural History",
       "prix": 37,
@@ -9844,8 +9609,18 @@
       "note": "adulte ≈ 20 $ (non inclus dans les pass)"
      }
     ],
-    "valeur_couverte_usd": 208,
+    "valeur_couverte_usd": 127,
     "bonus": [
+     {
+      "id": "empire_state",
+      "nom": "Empire State Building — observatoire du 86e (de nuit)",
+      "prix": 48
+     },
+     {
+      "id": "memorial_911",
+      "nom": "9/11 Memorial & Museum",
+      "prix": 33
+     },
      {
       "id": "statue_liberte",
       "nom": "Statue de la Liberté + Ellis Island",
@@ -9877,13 +9652,13 @@
       "prix": 30
      }
     ],
-    "valeur_bonus_usd": 213.5,
-    "economie_eur_pp": -49.28162790697675,
+    "valeur_bonus_usd": 294.5,
+    "economie_eur_pp": -124.63046511627907,
     "total_eur_pp": 363.70023255813953,
     "total_eur_3": 1091.1006976744186
    }
   ],
-  "meilleur": "citypass",
+  "meilleur": "aucun",
   "offres": {
    "citypass": {
     "nom": "New York CityPASS",
@@ -9976,13 +9751,6 @@
     "note": "All-Garden Pass week-end/fêtes ≈ 35-45 $ (tarif variable selon la date, à vérifier au moment de l'achat)"
    },
    {
-    "id": "mad",
-    "nom": "Museum of Arts and Design (MAD)",
-    "prix": 20,
-    "pass": [],
-    "note": "adulte ≈ 20 $ (non inclus dans les pass)"
-   },
-   {
     "id": "moma",
     "nom": "MoMA — Museum of Modern Art",
     "prix": 30,
@@ -9992,24 +9760,11 @@
     "note": "adulte 30 $ (28 $ en ligne selon un guide)"
    },
    {
-    "id": "empire_state",
-    "nom": "Empire State Building — observatoire du 86e (de nuit)",
-    "prix": 48,
-    "pass": [
-     "citypass",
-     "call"
-    ],
-    "note": "86e étage ≈ 44-52 $ selon le créneau"
-   },
-   {
-    "id": "memorial_911",
-    "nom": "9/11 Memorial & Museum",
-    "prix": 33,
-    "pass": [
-     "citypass",
-     "call"
-    ],
-    "note": "adulte ≈ 29-33 $"
+    "id": "mad",
+    "nom": "Museum of Arts and Design (MAD)",
+    "prix": 20,
+    "pass": [],
+    "note": "adulte ≈ 20 $ (non inclus dans les pass)"
    },
    {
     "id": "amnh",
@@ -10027,7 +9782,7 @@
   "metro": 35.0,
   "autres_transports": 76.25,
   "taxis": 66,
-  "attractions_sans_pass": 338,
+  "attractions_sans_pass": 257,
   "repas_estimation": {
    "bas": 300,
    "haut": 550
@@ -10389,20 +10144,12 @@
    "titre": "Marché de Noël de Columbus Circle"
   },
   {
-   "url": "https://www.madmuseum.org/visit",
-   "titre": "Museum of Arts and Design (MAD)"
-  },
-  {
    "url": "https://www.moma.org/visit/",
    "titre": "MoMA — Museum of Modern Art"
   },
   {
    "url": "https://www.macys.com/stores/ny/newyork/herald-square_3.html",
    "titre": "Macy's Herald Square : vitrines de Noël"
-  },
-  {
-   "url": "https://www.esbnyc.com/visit/hours-of-operation",
-   "titre": "Empire State Building — observatoire du 86e (de nuit)"
   },
   {
    "url": "https://freetoursbyfoot.com/bushwick-graffiti-bushwick-collective/",
@@ -10429,8 +10176,8 @@
    "titre": "Dyker Heights Christmas Lights"
   },
   {
-   "url": "https://911memorial.org/special-hours",
-   "titre": "9/11 Memorial & Museum"
+   "url": "https://www.madmuseum.org/visit",
+   "titre": "Museum of Arts and Design (MAD)"
   },
   {
    "url": "https://southstreetseaportmuseum.org/bowne-co-stationers/",
@@ -10485,7 +10232,7 @@
    "titre": "Big Apple Greeter"
   }
  ],
- "j_moins": 32,
+ "j_moins": 28,
  "voyage": {
   "titre": "New York — Noël 2026",
   "sous_titre": "Tour de contrôle familiale · 27 décembre 2026 → 1er janvier 2027",
